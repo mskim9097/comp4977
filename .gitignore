@@ -52,3 +52,6 @@ fastlane/test_output
 # Misc
 *.log
 .env
+
+# Separate repo for the term project
+project/
